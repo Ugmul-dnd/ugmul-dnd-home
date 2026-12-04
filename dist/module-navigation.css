@@ -24,3 +24,10 @@
 @media(max-width:650px){.module-switcher .wrap{gap:20px}.module-switcher a{font-size:11px;padding:13px 0}.module-card{padding:26px}.module-card-top{gap:10px}.modules-lead{font-size:14px}.module-beta{font-size:8px}.manifest-url{padding:14px;font-size:11px}}
 
 .character-number-example{margin:28px 0;max-width:720px}.character-number-example img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px}.character-number-example figcaption{margin-top:14px;color:var(--muted);font-size:14px;line-height:1.8}
+
+.feature-summary-page #overview.main-features { padding-block: clamp(1.5rem, 4vw, 3rem); }
+.feature-summary-page #overview.main-features .overview-feature { display: block; padding-block: 1.2rem; }
+.feature-summary-page #overview.main-features .overview-feature h3 { font: clamp(1.3rem, 2vw, 1.65rem)/1.2 var(--serif); color: var(--paper); margin: 0 0 .45rem; }
+.feature-summary-page #overview.main-features .overview-content { max-width: 78ch; font-size: 1rem; }
+.feature-summary-page #overview.main-features .overview-content li { margin-bottom: .3rem; }
+.feature-summary-page #overview.main-features .overview-content p { margin: .45rem 0 0; }
